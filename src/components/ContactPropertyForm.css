@@ -1,0 +1,221 @@
+.pd-contact-card {
+  padding: var(--space-5);
+  margin-bottom: var(--space-5);
+}
+
+.pd-contact-header h3 {
+  margin: 0 0 4px;
+  font-size: 1.25rem;
+}
+
+.pd-contact-header p {
+  margin: 0 0 var(--space-4);
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+.contact-recipient-toggle {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  margin-bottom: var(--space-4);
+  background: var(--warm-white);
+  padding: 4px;
+  border-radius: var(--radius-sm);
+}
+
+.contact-recipient-toggle .toggle-btn {
+  background: transparent;
+  border: 1px solid transparent;
+  padding: 8px 12px;
+  border-radius: var(--radius-sm);
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  transition: all 0.15s ease;
+}
+
+.contact-recipient-toggle .toggle-btn.active {
+  background: var(--white);
+  color: var(--navy);
+  border-color: var(--border);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+.contact-rep-info {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px;
+  background: var(--warm-white);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  margin-bottom: var(--space-4);
+}
+
+.rep-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: var(--navy);
+  color: var(--gold);
+  font-weight: 700;
+  display: grid;
+  place-items: center;
+  font-size: 0.85rem;
+  flex-shrink: 0;
+}
+
+.rep-details {
+  flex: 1;
+  min-width: 0;
+}
+
+.rep-details strong {
+  display: block;
+  font-size: 0.9rem;
+  color: var(--deep-navy);
+}
+
+.rep-details span {
+  display: block;
+  font-size: 0.78rem;
+  color: var(--text-muted);
+}
+
+.rep-badge {
+  display: inline-block;
+  font-size: 0.7rem;
+  font-weight: 600;
+  color: #15803d;
+  background: #dcfce7;
+  padding: 1px 6px;
+  border-radius: 4px;
+  margin-top: 3px;
+}
+
+.rep-phone-link {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: var(--white);
+  border: 1px solid var(--border);
+  display: grid;
+  place-items: center;
+  color: var(--navy);
+  flex-shrink: 0;
+  transition: all 0.15s ease;
+}
+
+.rep-phone-link:hover {
+  background: var(--navy);
+  color: var(--white);
+  border-color: var(--navy);
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.form-field {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.form-field label {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--deep-navy);
+}
+
+.form-field input,
+.form-field select,
+.form-field textarea {
+  padding: 10px 12px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  font-size: 0.88rem;
+  font-family: inherit;
+  background: var(--white);
+  color: var(--text-dark);
+  transition: border-color 0.15s ease;
+}
+
+.form-field input:focus,
+.form-field select:focus,
+.form-field textarea:focus {
+  outline: none;
+  border-color: var(--gold);
+}
+
+.form-field .input-error {
+  border-color: #ef4444;
+  background: #fef2f2;
+}
+
+.field-error {
+  font-size: 0.74rem;
+  color: #ef4444;
+  margin-top: 2px;
+}
+
+.contact-error-banner {
+  padding: 10px;
+  border-radius: var(--radius-sm);
+  background: #fef2f2;
+  border: 1px solid #fecaca;
+  color: #b91c1c;
+  font-size: 0.82rem;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.contact-success-box {
+  padding: var(--space-4);
+  background: #f0fdf4;
+  border: 1px solid #bbf7d0;
+  border-radius: var(--radius-sm);
+  text-align: center;
+}
+
+.success-icon {
+  width: 48px;
+  height: 48px;
+  margin: 0 auto 12px;
+  color: #16a34a;
+  display: grid;
+  place-items: center;
+}
+
+.contact-success-box h4 {
+  margin: 0 0 6px;
+  color: #15803d;
+  font-size: 1.1rem;
+}
+
+.contact-success-box p {
+  font-size: 0.84rem;
+  color: #166534;
+  margin-bottom: var(--space-3);
+}
+
+.contact-success-box code {
+  background: #dcfce7;
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+.success-note {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+}
